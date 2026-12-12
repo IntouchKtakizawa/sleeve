@@ -2,7 +2,7 @@
 
 **Your music, on record.** A browser-based music rating journal, hosted on GitHub Pages.
 
-Website: https://intouchktakizawa.github.io/sleeve/
+Website: https://sleeve.is-local.org/
 
 ## Features
 
