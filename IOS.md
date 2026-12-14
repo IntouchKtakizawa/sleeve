@@ -49,7 +49,7 @@ Run `npm run build:ios` again after every change to the web code.
 | Description | Start from the README feature list |
 | Keywords | music,rating,album,review,journal,vinyl,collection,diary,songs |
 | Support URL | https://github.com/IntouchKtakizawa/sleeve (or the Pages site) |
-| Privacy Policy URL | https://intouchktakizawa.github.io/sleeve/privacy.html (included in `public/privacy.html`; it goes live after you rebuild and push the Pages site) |
+| Privacy Policy URL | https://sleeve.is-local.org/privacy.html (included in `public/privacy.html`; it goes live after you rebuild and push the Pages site) |
 | Age rating | Answer "None" to everything. Result: 4+ |
 | App Privacy | **Data Not Collected** |
 | Price | Free |
@@ -80,7 +80,7 @@ Back on the app's **App Store** tab: choose the build, fill in *App Review Infor
 
 ## Publishing the privacy page
 
-The privacy policy is in `public/privacy.html`. Rebuild the website with `npm run build:pages`, commit `docs/` and push to `main`. It will then be at https://intouchktakizawa.github.io/sleeve/privacy.html. App Store Connect needs this URL before you can submit.
+The privacy policy is in `public/privacy.html`. Rebuild the website with `npm run build:pages`, commit `docs/` and push to `main`. It will then be at https://sleeve.is-local.org/privacy.html. App Store Connect needs this URL before you can submit.
 
 ## Updating later
 

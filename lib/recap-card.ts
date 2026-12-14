@@ -113,7 +113,7 @@ export async function drawRecap(input: RecapInput): Promise<Blob> {
   });
 
   ctx.fillStyle = muted; ctx.font = `500 30px ${FONT}`; ctx.textAlign = 'center';
-  ctx.fillText('Rate your music · intouchktakizawa.github.io/sleeve', W / 2, H - 80);
+  ctx.fillText('Rate your music · sleeve.is-local.org', W / 2, H - 80);
 
   return new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('Could not create the image.')), 'image/png'));
 }
